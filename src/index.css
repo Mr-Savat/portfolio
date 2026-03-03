@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+    --black-gradient: linear-gradient(144.39deg,
+            #ffffff -278.56%,
+            #6d6d6d -78.47%,
+            #11101d 91.61%);
+    --card-shadow: 0px 20px 100px -10px rgba(66, 71, 91, 0.1);
+}
+
+* {
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* herro */
+@keyframes blob {
+    0%, 100% { transform: translate(0px, 0px) scale(1); }
+    33% { transform: translate(30px, -50px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(0.9); }
+  }
+  
+  .animate-blob {
+    animation: blob 7s infinite;
+  }
+  
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+  
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+  }
+  
+  .animate-float-slow {
+    animation: float-slow 6s ease-in-out infinite;
+  }
+  
+  @keyframes float-slower {
+    0%, 100% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(-15px) scale(1.05); }
+  }
+  
+  .animate-float-slower {
+    animation: float-slower 8s ease-in-out infinite;
+  }
+  
+  .animate-float {
+    animation: float-slow 4s ease-in-out infinite;
+  }
+  
+  .animation-delay-500 {
+    animation-delay: 500ms;
+  }
+  
+  .animation-delay-1000 {
+    animation-delay: 1000ms;
+  }
+  
+  @keyframes scroll {
+    0% { transform: translateY(0); opacity: 1; }
+    75% { transform: translateY(15px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 0; }
+  }
+  
+  .animate-scroll {
+    animation: scroll 2s infinite;
+  }
+  
+  @keyframes float-particle {
+    from { transform: translateY(0) rotate(0deg); }
+    to { transform: translateY(-100vh) rotate(360deg); }
+  }
+  
+  .perspective {
+    perspective: 2000px;
+  }
+  
+  .group:hover .rotate-y-12 {
+    transform: rotateY(12deg) rotateX(8deg);
+  }
+  
+  /* Remove the rotate-x-8 class from your CSS as it's not defined */
+  .group:hover .rotate-x-8 {
+    transform: rotateX(8deg);
+  }
+
+
+  
